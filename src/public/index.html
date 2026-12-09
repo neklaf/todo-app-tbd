@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self';">
+  <title>Aplicación de Tareas | TODO List</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Gestor de Tareas</h1>
+      <p class="subtitle">Organiza tus actividades de forma simple y eficiente</p>
+    </header>
+
+    <main class="app-main">
+      <!-- Sección del Formulario para Agregar Tarea -->
+      <section class="task-form-section">
+        <form id="task-form" class="task-form" novalidate>
+          <div class="form-group">
+            <label for="task-title">Título <span class="required">*</span></label>
+            <input 
+              type="text" 
+              id="task-title" 
+              name="title" 
+              placeholder="¿Qué necesitas hacer?" 
+              autocomplete="off"
+              maxlength="150"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="task-desc">Descripción (opcional)</label>
+            <textarea 
+              id="task-desc" 
+              name="description" 
+              placeholder="Detalles adicionales sobre la tarea..." 
+              rows="3"
+              maxlength="1000"
+            ></textarea>
+          </div>
+
+          <button type="submit" id="btn-submit-task" class="btn btn-primary">
+            <span class="btn-icon">+</span> Agregar Tarea
+          </button>
+        </form>
+
+        <!-- Contenedor para mensajes de error y notificaciones -->
+        <div id="form-feedback" class="feedback-message hidden" role="alert" aria-live="polite"></div>
+      </section>
+
+      <!-- Sección de Listado de Tareas -->
+      <section class="task-list-section">
+        <div class="task-list-header">
+          <h2>Mis Tareas</h2>
+          <div id="task-counters" class="task-counters">
+            <span class="badge" id="total-count">Total: 0</span>
+            <span class="badge badge-success" id="completed-count">Completadas: 0</span>
+          </div>
+        </div>
+
+        <ul id="task-list" class="task-list" aria-label="Lista de tareas">
+          <!-- Las tareas se renderizarán dinámicamente aquí -->
+        </ul>
+
+        <div id="empty-state" class="empty-state hidden">
+          <p>No tienes tareas pendientes. ¡Agrega una nueva arriba!</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>&copy; 2026 Todo Application - Vanilla JS & Node.js</p>
+    </footer>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
