@@ -13,7 +13,7 @@ Este proyecto sigue **Trunk-Based Development (TBD)**. Al proponer cambios, comm
 
 ## 2. Integración frecuente y ramas de corta duración
 - Trabaja preferiblemente con **cambios pequeños e incrementales** directamente sobre `main` o mediante ramas muy cortas (*short-lived feature branches*) enfocadas en una única tarea.
-- Si se crea una rama, debe fusionarse de vuelta a `main` lo antes posible (idealmente en el mismo día o en menos de 2 días) y eliminarse tras el merge.
+- Si se crea una rama, debe fusionarse de vuelta a `main` lo antes posible (idealmente en el mismo día o en menos de 7 días) y eliminarse tras el merge.
 - Mantén cualquier rama corta sincronizada con `main` con frecuencia (por ejemplo, usando `git pull --rebase origin main`) para evitar conflictos grandes.
 
 ## 3. Commits pequeños y atómicos
